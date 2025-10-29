@@ -1,0 +1,38 @@
+body {
+  background-color: #121212;
+  color: #e0e0e0;
+  font-family: "Inter", "Roboto", sans-serif;
+}
+
+h1, h2, h3 {
+  color: #80cbc4;
+  font-weight: 600;
+}
+
+.sidebarPanel {
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.mainPanel {
+  background-color: #181818;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 0 10px rgba(0, 255, 127, 0.15);
+}
+
+.dataTables_wrapper {
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+a {
+  color: #00bfa5;
+}
+
+a:hover {
+  color: #1de9b6;
+}
+
